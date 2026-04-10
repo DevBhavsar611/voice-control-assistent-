@@ -1,0 +1,8 @@
+streamlit
+faster-whisper
+sounddevice
+soundfile
+ollama
+groq
+python-dotenv
+pydub
